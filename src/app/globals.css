@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 255, 255, 255;
+  --foreground: 23, 23, 23;
+}
+
+[class='dark'] {
+  --background: 10, 10, 10;
+  --foreground: 237, 237, 237;
+}
+
+body {
+  color: rgb(var(--foreground));
+  background: rgb(var(--background));
+}
+
+.gradient-bg {
+  background: linear-gradient(
+    45deg,
+    rgba(var(--background), 1) 0%,
+    rgba(var(--foreground), 0.1) 100%
+  );
+} 
+
+.header-li{
+  width: 85px;
+  border: 2px solid black;
+  text-align: center;
+  border-radius: 10px;
+}
